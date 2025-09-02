@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .flex-container1 {
+            display: flex;
+            justify-content: center;
+        }
+        .flex-container1 > div {
+            margin: 10px;
+            padding: 20px;
+            background: rgb(173, 117, 117);
+            font-size: 20px;
+        }
+        .flex-container2 {
+            display:flex;
+            flex-direction: column;
+        }
+        .flex-container2 > div {
+            margin: 10px;
+            padding: 30px;
+            font-size: 30px;
+            background: rgb(189, 189, 136);
+            
+        }
+        .flex-container3 {
+            display:flex;
+            justify-content: space-between;
+        }
+        .flex-container3 > div {
+            margin:10px;
+            padding: 20px;
+            font-size: 20px;
+            background-color: rgb(149, 154, 233);
+        }
+        .flex-container4 {
+            display: flex;
+            height: 300px;
+            align-items: flex-start;         
+        }  
+        .flex-container4 > div {
+            margin:10px;
+            padding: 20px;
+            font-size: 20px;
+            background-color: rgb(193, 238, 88);   
+        }
+        .flex-container5 {
+            display: flex;
+            height: 150px;
+            flex-wrap: wrap;
+        }
+        .flex-container5 > div {
+            margin:10px;
+            padding: 20px;
+            font-size: 20px;
+            background-color: rgb(218, 99, 188);  
+        }
+        .flex-container6 {
+            display: flex;
+            height: 100px;
+            flex-wrap: wrap;
+        }
+        .flex-container6 > div {
+            margin:10px;
+            padding: 20px;
+            font-size: 20px;
+            background-color: rgb(224, 110, 129);  
+        }
+         .flex-container7 {
+            display: flex;
+            height: 50px;
+        }
+        .flex-container7 > div {
+            margin:20px;
+            padding: 40px;
+            font-size: 20px;
+            background-color: rgb(99, 83, 50);  
+            flex: 0 1 200px;
+        }
+        .flex-container8 {
+            display: flex;
+            height: 100px;
+            
+        }
+        .flex-container8 > div {
+            margin:10px;
+            padding: 20px;
+            font-size: 20px;
+            background-color: rgb(59, 223, 73); 
+            align-self: flex-end;
+        }
+        .flex-container9 {
+            display: flex;
+            height: 100px;
+            flex-wrap: wrap;   
+        }
+        .flex-container9 > div {
+            flex: 1 1 250px; 
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            background: #c58989;    
+        }
+        .cards img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        .flex-content {
+            padding: 15px;
+        }
+        @media (max-width: 800px) {
+            .flex-container9 > div {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+    <h1>Exercise 1</h1>
+        <div class="flex-container1">
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+        </div>
+
+    <h1>Exercise 2</h1>
+        <div class="flex-container2">
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+        </div>
+
+    <h1>Exercise 3</h1>
+        <div class="flex-container3">
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+            <div>Box4</div>
+            <div>Box5</div>
+        </div>
+
+    <h1>Exercise 4</h1>
+        <div class="flex-container4">
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+            <div>Box4</div>
+            <div>Box5</div>
+        </div>
+
+    <h1>Exercise 5</h1>
+        <div class="flex-container5">
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+            <div>Box4</div>
+            <div>Box5</div>
+            <div>Box6</div>
+            <div>Box7</div>
+            <div>Box8</div>
+        </div>
+    
+    <h2>Exercise 6</h2>
+        <div class="flex-container6">
+            <div style="flex-grow: 1">Box1</div>
+            <div style="flex-grow: 2">Box2</div>
+            <div style="flex-grow: 3">Box3</div>
+        </div>
+
+    <h2>Exercise 7</h2>
+        <div class="flex-container7"> 
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+        </div>
+        
+    <h2>Exercise 8</h2>
+        <div class="flex-container8"> 
+            <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+        </div>
+
+     <h1>Exercise 9</h1>
+        <div class="flex-container9">
+        <div class="cards">
+            <img src="https://www.state.gov/wp-content/uploads/2019/04/Japan-2107x1406.jpg" alt="image 1">
+         <div class="flex-content">
+            <h3>Japan</h3>
+            <p>Arigato</p>
+        </div>
+        </div>
+        
+        <div class="cards">
+            <img src="https://career-advice.jobs.ac.uk/wp-content/uploads/Japan-e1634207070862-1170x630.jpg.optimal.jpg" alt="image 2">
+        <div class="flex-content">
+            <h3>Japan</h3>
+            <p>Mount Fuji</p>
+        </div>
+        </div>
+
+        <div class="cards">
+            <img src="https://theluxurylifestylemagazine.com/wp-content/uploads/2023/09/Screenshot-2023-09-27-204159.png" alt="image 3">
+        <div class="flex-content">
+            <h3>Japan</h3>
+            <p>Aisheteru</p>
+        </div>
+        </div>
+
+        <div class="cards">
+            <img src="https://myoona.ph/content/dam/oona/aem-images/blog-ph/south-korea-visa-requirements.webp" alt="image 4">
+        <div class="flex-content">
+            <h3>Korea</h3>
+            <p>kamsahamnida</p>
+        </div>
+        </div>
+        </div>
+</html>
